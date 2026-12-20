@@ -1,0 +1,69 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 54206,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "159d67aa3856cd10383dacdfd052567e378bd198df458e259b97a54b0d35516d",
+      "sha256": "159d67aa3856cd10383dacdfd052567e378bd198df458e259b97a54b0d35516d"
+    },
+    "source": {
+      "bytes": 7248,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "73e7a1b75e80c4cddfdaf6e1aaf11a39c54940f5e5c483792a1dbbd86e154ef0",
+      "sha256": "73e7a1b75e80c4cddfdaf6e1aaf11a39c54940f5e5c483792a1dbbd86e154ef0"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "Counting early picks answers the second question of Anholcer, Bartkowiak, Bosek and Grytczuk (arXiv:2612.02800v1, §7, Problem 7.4, p. 14) in the negative. No fixed order for thirteen goods guarantees envy-freeness up to any item on the five-cycle under positive Borda scores. For each order, one agent can force a violation by moving at most five goods to the front of a common ranking, preserving their order. Five is best possible. If four agents have the same set of three favourite goods, the minimum menu size is two.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": null,
+    "current_version": 1,
+    "doi": null,
+    "kind": "note",
+    "lean_source": {
+      "revision": "5575cfe1b1621dd6ee2aa8f2d75a9455635f8565",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/5575cfe1b1621dd6ee2aa8f2d75a9455635f8565/D5/S3/Combinatorics/FairDivision/AnholcerC5Refutation.lean"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 54206,
+      "sha256": "159d67aa3856cd10383dacdfd052567e378bd198df458e259b97a54b0d35516d",
+      "url": "/api/v1/collected-papers/anholcer-2026-problem-7-4-c5-universality/files/pdf?version=1"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-12-20T19:31:33.833752720Z",
+    "record": "anholcer-2026-problem-7-4-c5-universality",
+    "repository_name": "10.5281-zenodo.25460994-no-universal-thirteen-turn-draft-on-the-five-cycle-a-negative-answer-to-the",
+    "source": {
+      "bytes": 7248,
+      "sha256": "73e7a1b75e80c4cddfdaf6e1aaf11a39c54940f5e5c483792a1dbbd86e154ef0",
+      "url": "/api/v1/collected-papers/anholcer-2026-problem-7-4-c5-universality/files/source?version=1"
+    },
+    "title": "No universal thirteen-turn draft on the five-cycle: A negative answer to the question of Anholcer, Bartkowiak, Bosek and Grytczuk",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2026-12-20T19:31:33.833752720Z",
+        "revision": "1",
+        "version": 1,
+        "version_label": null
+      }
+    ],
+    "work": "anholcer-2026-problem-7-4-c5-universality"
+  }
+}

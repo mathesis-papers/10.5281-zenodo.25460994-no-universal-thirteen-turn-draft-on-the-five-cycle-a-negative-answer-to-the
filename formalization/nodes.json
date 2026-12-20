@@ -1,0 +1,78 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:anholcer-2026-problem-7-4-c5-universality:1:s1",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "5575cfe1b1621dd6ee2aa8f2d75a9455635f8565",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/5575cfe1b1621dd6ee2aa8f2d75a9455635f8565/D5/S3/Combinatorics/FairDivision/AnholcerC5Refutation.lean"
+      },
+      "lineage": "collected:anholcer-2026-problem-7-4-c5-universality:s1",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "anholcer-2026-problem-7-4-c5-universality",
+      "scope": "in_scope",
+      "statement": "Every thirteen-turn word on $C_5$ fails EFX on some profile in\n$\\mathcal P_5$. The word $1124234355535$ gives EFX throughout $\\mathcal P_4$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "No universal thirteen-turn draft on the five-cycle: A negative answer to the question of Anholcer, Bartkowiak, Bosek and Grytczuk",
+      "toolchain": null,
+      "version": 1,
+      "work": "anholcer-2026-problem-7-4-c5-universality"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s2",
+      "contributor": null,
+      "identity": "collected:anholcer-2026-problem-7-4-c5-universality:1:s2",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "5575cfe1b1621dd6ee2aa8f2d75a9455635f8565",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/5575cfe1b1621dd6ee2aa8f2d75a9455635f8565/D5/S3/Combinatorics/FairDivision/AnholcerC5Refutation.lean"
+      },
+      "lineage": "collected:anholcer-2026-problem-7-4-c5-universality:s2",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "anholcer-2026-problem-7-4-c5-universality",
+      "scope": "in_scope",
+      "statement": "The minimum defect is one point, and $2\\le\\mu_{C_5}(13)\\le5$.\nOn profiles where at least four agents have the same set of three\nfavourite goods, the minimum menu size is two. More generally, if $s$\nagents have the same such set, any $6-s$ distinct cyclic relabellings\nof $3541235211244$ suffice for $3\\le s\\le5$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "No universal thirteen-turn draft on the five-cycle: A negative answer to the question of Anholcer, Bartkowiak, Bosek and Grytczuk",
+      "toolchain": null,
+      "version": 1,
+      "work": "anholcer-2026-problem-7-4-c5-universality"
+    }
+  ]
+}

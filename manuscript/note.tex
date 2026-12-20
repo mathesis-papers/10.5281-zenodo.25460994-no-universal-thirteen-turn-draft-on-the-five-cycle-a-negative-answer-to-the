@@ -1,0 +1,213 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={No universal thirteen-turn draft on the five-cycle: A negative answer to the question of Anholcer, Bartkowiak, Bosek and Grytczuk},pdfauthor={Haobo Ma; Wenlin Zhang},pdfsubject={Fair division under positive Borda scores; CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\title{No universal thirteen-turn draft on the five-cycle\\[4pt]
+\large A negative answer to the question of Anholcer, Bartkowiak, Bosek and Grytczuk}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore\\\small ChronoAI Pte Ltd, Singapore}
+\date{19 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+Counting early picks answers the second question of Anholcer, Bartkowiak,
+Bosek and Grytczuk (arXiv:2612.02800v1, \S7, Problem~7.4, p.~14) in the
+negative. No fixed order for thirteen goods guarantees envy-freeness up to
+any item on the five-cycle under positive Borda scores. For each order, one agent can force a violation by moving at most five
+goods to the front of a common ranking, preserving their order. Five is
+best possible. If four agents have the same set of three favourite goods,
+the minimum menu size is two.
+\end{abstract}
+
+\section*{One order or a menu?}
+Payan, Sengupta and Viswanathan \cite[p.~1]{graph} study fairness along
+the edges of a graph. Anholcer et al.\ \cite[Problem~7.4]{drafts} ask
+whether one picking order can guarantee it on a cycle of length five,
+in the case of thirteen goods. Their question is
+\textquotedblleft Is $13\in\sigma(C_5)$?\textquotedblright{}
+We determine how little disagreement can rule out every order.
+
+Five agents sit in cyclic order $1,2,3,4,5$. Each assigns the thirteen goods the
+scores $13,12,\ldots,1$ in some order and adds scores over bundles. A word
+$W=w_1\cdots w_{13}$ specifies that agent $w_t$ takes her favourite remaining
+good at turn $t$. Write $X_i$ for the bundle of agent $i$, $b_i=|X_i|$ and
+$v_i$ for her valuation. Envy-freeness up to any item (EFX) requires
+\[
+ v_i(X_i)\ge v_i(X_j\setminus\{g\})\qquad(g\in X_j)
+\]
+for each ordered pair of neighbours $i,j$. A word satisfying EFX for every
+profile is universal. The spectrum $\sigma(G)$ consists of the lengths of
+universal words on a graph $G$.
+
+Let $\mathcal P_k$ consist of profiles in which four agents share a ranking
+and the fifth moves a set of at most $k$ goods to the front, preserving
+the order within the set and within its complement.
+
+\begin{theorem}
+Every thirteen-turn word on $C_5$ fails EFX on some profile in
+$\mathcal P_5$. The word $1124234355535$ gives EFX throughout $\mathcal P_4$.
+\end{theorem}
+
+\begin{proof}
+\textit{Five promotions suffice.} Suppose a word works throughout $\mathcal P_5$. We use the top block of
+\cite[Lemma~6.1, p.~10]{borda}, as in the four-cycle argument
+of \cite[Proposition~6.6, p.~13]{drafts}. Label the goods $1,\ldots,13$.
+All agents except an observer $i$ rank them in that order. In $i$'s ranking
+move a set $B$ of at most five goods to the front, preserving order within
+$B$ and its complement. Require that $B$ contain every turn of $i$ preceding
+a member of $B$. Then good $t$ is taken at turn $t$. Indeed, at each of her
+turns $i$ ranks that good above all later ones, and the other agents do so
+automatically. Goods after the last member of $B$ retain score $14-t$.
+
+\smallskip
+\noindent\textit{Bundle sizes.}
+If $b_i=p\le2$ and a neighbour $j$ has at least $p+2$ picks, promote all
+$p$ picks of $i$ and the first $p+1$ of $j$. Delete another good of $j$.
+The retained goods score at least $9(p+1)>13p$ since $|B|\le5$.
+Thus each neighbour of $i$ has at most $p+1$ picks.
+
+An agent with at most one pick would bound the total by
+$1+2+2+3+3=11$, applying this rule twice around the cycle. An agent with
+at least four would need two neighbours with at least three each, giving
+at least $4+3+3+2+2=14$. Hence two agents pick twice and three pick
+three times.
+
+\smallskip
+\noindent\textit{The first eight turns.}
+Suppose a neighbour $j$ with three picks takes her second before $i$
+takes her second. Promote the first pick of $i$ and the first two of $j$.
+Deleting the third of $j$ leaves at least $12+11=23$ points against at
+most $13$ for the first pick of $i$. The remaining picks of $i$ must
+therefore contribute at least ten. If her second turn were ninth or later,
+they would contribute at most $5+4=9$.
+
+Call an agent early if she picks twice by turn eight. On an edge joining
+two agents with three picks each, apply the preceding argument to the one
+whose second turn comes later. Both are early. Every neighbour of either
+endpoint is then early too, since her second turn either precedes that
+endpoint's second turn or satisfies the same bound.
+
+If the two agents with two picks are adjacent, the other three form a path.
+Its two edges force all five agents to be early, requiring ten turns.
+Otherwise the cyclic list of sizes, up to rotation and reflection, is
+\[
+                     3,\quad 3,\quad 2,\quad 3,\quad 2 .
+\]
+The first edge forces its endpoints and both agents with two picks to
+fill all eight early turns. The remaining agent $i$ starts at turn nine
+or later. Promote just the first good of a neighbour in $i$'s ranking.
+Deleting that neighbour's other good leaves $13$ points, whereas $i$
+gets at most $5+4+3=12$. This proves the first assertion.
+
+\smallskip
+\noindent\textit{Four promotions can be tolerated.}
+For the stated word the turns are
+\[
+\begin{array}{c|ccccc}
+ i &1&2&3&4&5\\ \hline
+ \text{turns}&1,2&3,5&6,8,12&4,7&9,10,11,13 .
+\end{array}
+\]
+A pick at $t$ earns at least $14-t$, since at most $t-1$ better goods
+are gone. Thus every agent earns at least $13$, covering all comparisons
+towards a pair. Agents $2$ and $4$ each pick twice before agent $3$'s
+second turn, with their first picks before her first. Hence their two
+picks beat any two of hers, matched in time order. Only agents $1$ and
+$4$ comparing with agent $5$ remain. Each earns at least $10+7=17$.
+
+Fix such an observer. If she uses the common ranking, at least six of
+the first eight picks follow it, since no agent picks more than twice
+there. Thus all remaining scores are at most seven. The best three sum
+to at most $7+6+5=18$. To exceed $17$, the good worth seven must still
+be available at turn nine. Both observer picks then beat it, earning
+at least $10+8=18$ by the turn bound on her first pick.
+
+If the observer made the promotions, let $r$ promoted goods remain
+at turn nine. All picks respect the relative order of unpromoted goods,
+so the $5-r$ remaining unpromoted goods have precisely the bottom
+$5-r$ scores. For $r=0$ any three total at most $5+4+3=12$.
+For $r>0$ both observer picks were promoted and beat every remaining
+promotion. Thus $r\le2$. If $r=1$, the observer has at least $12+11$
+(she holds two of the top three, as the remaining promotion ranks
+among the first four). Any three remaining goods total at most $11+4+3$.
+If $r=2$, she has $13+12$, against at most $11+10+3$.
+This proves the second assertion.
+\end{proof}
+
+\newpage
+\section*{Menus and the cost of one fixed order}
+A menu is a fixed set of words. After seeing the profile one may choose
+any member giving EFX. Write $\mu_{C_5}(13)$ for the minimum size of a
+menu covering all profiles. The defect of a word is the maximum of
+$v_i(X_j\setminus\{g\})-v_i(X_i)$ over all profiles, ordered neighbours
+and $g\in X_j$.
+
+\begin{corollary}
+The minimum defect is one point, and $2\le\mu_{C_5}(13)\le5$.
+On profiles where at least four agents have the same set of three
+favourite goods, the minimum menu size is two. More generally, if $s$
+agents have the same such set, any $6-s$ distinct cyclic relabellings
+of $3541235211244$ suffice for $3\le s\le5$.
+\end{corollary}
+\begin{proof}
+Theorem~1 forces positive integral defect and rules out a single word
+even when four agents agree. Anholcer et al.\ \cite[Theorem~6.8 and
+proof, p.~14]{drafts} give five rotations of $W=3541235211244$ covering
+all profiles. They show that $W$ has defect one on $1\to2$ and
+nonpositive defect elsewhere. Moreover, failure forces the goods taken
+at turns $4,5,8$ to be agent $1$'s three favourites.
+
+In a rotation add a constant modulo five to every label. Call the image
+of $1$ the observer. The first five turns include every agent once.
+Suppose the observer belongs to a group of $s\ge3$ agents with the same
+set of three favourites. Each group member takes one of these goods
+whenever any remain, regardless of their internal order. Thus the first
+five turns exhaust the set, ruling out a favourite at turn eight.
+Any $6-s$ distinct rotations include an observer
+in the group, proving the claim.
+\end{proof}
+
+The exact unrestricted menu size and the separate six-good question on
+$K_4$ in Problem~7.4 are outside this argument.
+
+\smallskip
+\noindent\textit{Formal scope.}
+In \href{https://github.com/the-omega-institute/trureturing/blob/5575cfe1b1621dd6ee2aa8f2d75a9455635f8565/D5/S3/Combinatorics/FairDivision/AnholcerC5Refutation.lean}{\texttt{AnholcerC5Refutation.lean}},
+\texttt{result} proves $13\notin\sigma(C_5)$ for unrestricted positive
+Borda profiles. The restriction on the witnessing rankings, its sharpness
+and Corollary~2 have written proofs above. The accompanying finite
+calculation checks nonexistence, the stated defect of $W$ and the
+$\mathcal P_4$ example independently.
+
+\begin{thebibliography}{9}
+\bibitem{drafts} M. Anholcer, M. Bartkowiak, B. Bosek and J. Grytczuk,
+\emph{First in, last out: fair drafts along a line and in the long run}
+(2026). \href{https://arxiv.org/abs/2612.02800v1}{arXiv:2612.02800v1}.
+\bibitem{borda} M. Anholcer, M. Bartkowiak, B. Bosek and J. Grytczuk,
+\emph{How long can a draft be fair? Picking orders that guarantee EFX for
+every Borda profile} (2026).
+\href{https://arxiv.org/abs/2611.41596v1}{arXiv:2611.41596v1}.
+\bibitem{graph} J. Payan, R. Sengupta and V. Viswanathan,
+\emph{Locally EFX allocations over a graph} (2022).
+\href{https://arxiv.org/abs/2202.10946v1}{arXiv:2202.10946v1}.
+\end{thebibliography}
+
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).
+\end{document}
