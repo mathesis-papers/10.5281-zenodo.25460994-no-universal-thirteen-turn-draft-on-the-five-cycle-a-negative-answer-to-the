@@ -5,13 +5,15 @@
 Counting early picks answers the second question of Anholcer, Bartkowiak, Bosek and Grytczuk (arXiv:2612.02800v1, §7, Problem 7.4, p. 14) in the negative. No fixed order for thirteen goods guarantees envy-freeness up to any item on the five-cycle under positive Borda scores. For each order, one agent can force a violation by moving at most five goods to the front of a common ranking, preserving their order. Five is best possible. If four agents have the same set of three favourite goods, the minimum menu size is two.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25460995](https://doi.org/10.5281/zenodo.25460995)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25460994](https://doi.org/10.5281/zenodo.25460994)
 - License: CC-BY-4.0
 - Version: 1
 - Mathesis record: [anholcer-2026-problem-7-4-c5-universality](https://mathesis-omega-research.apps.chrono-ai.fun/papers/anholcer-2026-problem-7-4-c5-universality?version=1)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). No universal thirteen-turn draft on the five-cycle: A negative answer to the question of Anholcer, Bartkowiak, Bosek and Grytczuk. Mathesis, version 1. https://mathesis-omega-research.apps.chrono-ai.fun/papers/anholcer-2026-problem-7-4-c5-universality?version=1
+Haobo Ma, Wenlin Zhang (2026). No universal thirteen-turn draft on the five-cycle: A negative answer to the question of Anholcer, Bartkowiak, Bosek and Grytczuk. Mathesis, version 1. https://doi.org/10.5281/zenodo.25460995
 
 ## Statement progress
 
